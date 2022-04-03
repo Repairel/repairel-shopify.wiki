@@ -22,3 +22,4 @@ Features made so far up to this release include:
 * There is a Figma design for the filter which the team did not manage to implement due to time restrictions as it would demand refactoring to be done to original design. This task is feasible and any good frontend developer should be able momdify the script.js and style.css files accordingly to match the desired Figma design (that had checkboxes instead).
 * At some point, the site might want to add cookies. A Javascript developer can assist with this in a short amount of time.
 * Removing margins on the landing page and having full cover-images that expand the entire screen width are optimal so a CSS developer should be able to manage tweaking the CSS to accomodate this change.
+* A domain name to replace the currently verbose one.
